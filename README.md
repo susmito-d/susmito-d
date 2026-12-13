@@ -5,7 +5,7 @@
   <img alt="Susmito Datta, builder, learning AI engineering" src="assets/banner-light.svg" width="100%">
 </picture>
 
-**Susmito Datta**, builder learning AI engineering. Let my work speak louder than my credentials.
+**Let my work speak louder than my credentials.**
 
 [Portfolio](https://susmito-portfolio.vercel.app) · [GitHub](https://github.com/susmito-d)
 
@@ -47,9 +47,11 @@ A relaxed 36-month path with a checkpoint every six months. It has three tracks:
 
 ## Tools
 
-`Python` `Git` `Linux` `Termux`  
-Also used: `TypeScript` `Next.js` `Tailwind CSS`  
-Exploring next: `NumPy` `Pandas` `PyTorch`
+**Using:** `Python` `Git` `Linux` `Termux`
+
+**Also used:** `TypeScript` `Next.js` `Tailwind CSS`
+
+**Exploring next:** `NumPy` `Pandas` `PyTorch`
 
 > [!NOTE]
 > This list shows where I am on my journey, not a claim of expertise.
