@@ -5,7 +5,7 @@
   <img alt="Susmito Datta, builder, learning AI engineering" src="assets/banner-light.svg" width="100%">
 </picture>
 
-**Let my work speak louder than my credentials.**
+**Susmito Datta**, builder learning AI engineering. Let my work speak louder than my credentials.
 
 [Portfolio](https://susmito-portfolio.vercel.app) · [GitHub](https://github.com/susmito-d)
 
